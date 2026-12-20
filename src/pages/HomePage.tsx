@@ -1,0 +1,48 @@
+import { Seo } from '@/components/ui/Seo';
+import { SectionDivider } from '@/components/ui/SectionDivider';
+import { HeroSection } from '@/components/sections/HeroSection';
+import { TrustMarquee } from '@/components/sections/TrustMarquee';
+import { ProductsShowcase } from '@/components/sections/ProductsShowcase';
+import { WaterBottleShowcase } from '@/components/sections/WaterBottleShowcase';
+import { AboutSection } from '@/components/sections/AboutSection';
+import { ProcessSection } from '@/components/sections/ProcessSection';
+import { ImpactSection } from '@/components/sections/ImpactSection';
+import { IndustriesSection } from '@/components/sections/IndustriesSection';
+import { TestimonialsSection } from '@/components/sections/TestimonialsSection';
+import { CtaSection } from '@/components/sections/CtaSection';
+
+export default function HomePage() {
+  return (
+    <>
+      <Seo
+        title="Shrivana Eco Packaging — Sustainable Packaging Solutions"
+        description="Pack Today. Protect Tomorrow. Eco-friendly bottles, kraft pouches, corrugated boxes, bagasse food containers, and beverage cups crafted for a greener future."
+      />
+      <HeroSection />
+      <SectionDivider
+        variant="torn-to-ivory"
+        topColor="var(--color-forest-900)"
+        bottomColor="var(--color-ivory-50)"
+      />
+      <TrustMarquee />
+      <ProductsShowcase />
+      <SectionDivider
+        variant="curve-to-forest"
+        topColor="var(--color-forest-900)"
+        bottomColor="var(--color-ivory-50)"
+      />
+      <WaterBottleShowcase />
+      <SectionDivider
+        variant="curve-to-ivory"
+        topColor="var(--color-forest-900)"
+        bottomColor="var(--color-ivory-50)"
+      />
+      <AboutSection />
+      <ProcessSection />
+      <ImpactSection />
+      <IndustriesSection />
+      <TestimonialsSection />
+      <CtaSection />
+    </>
+  );
+}

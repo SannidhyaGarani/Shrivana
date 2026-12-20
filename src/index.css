@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-900: #0F2A1B;
+  --color-forest-800: #153924;
+  --color-forest-700: #1E4D32;
+  --color-forest-600: #286240;
+  --color-leaf-500: #6BAE4A;
+  --color-leaf-400: #86C268;
+  --color-kraft-300: #C8B08A;
+  --color-kraft-200: #DCCBB0;
+  --color-kraft-100: #EAE0CE;
+  --color-ivory-50: #F7F3EA;
+  --color-ivory-100: #EFE9DC;
+  --color-ivory-200: #E4DBC9;
+  --color-brass-400: #C6A15B;
+  --color-brass-300: #D8B979;
+  --color-brass-500: #A98643;
+  --color-ink: #14231A;
+  --color-ink-muted: #4C5B52;
+
+  --font-display: "Fraunces Variable", "Fraunces", Georgia, serif;
+  --font-sans: "Manrope Variable", "Manrope", system-ui, -apple-system, sans-serif;
+  --font-accent: "Instrument Serif", Georgia, serif;
+
+  --shadow-editorial: 0 18px 40px -20px rgba(15, 42, 27, 0.24);
+  --shadow-soft: 0 8px 22px -12px rgba(15, 42, 27, 0.14);
+  --shadow-brass: 0 10px 26px -12px rgba(198, 161, 91, 0.5);
+}
+
+@layer base {
+  html {
+    background-color: var(--color-forest-900);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--color-ivory-50);
+    overflow-x: clip;
+    min-height: 100svh;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-variation-settings: "SOFT" 55, "WONK" 0;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brass-400);
+    outline-offset: 2px;
+  }
+}
+
+/* Lightweight warm-ivory kraft tone (GPU-friendly, zero mix-blend lag) */
+.bg-kraft-paper {
+  background-color: var(--color-ivory-50);
+  background-image:
+    radial-gradient(ellipse 75% 55% at 12% 8%, rgba(200, 176, 138, 0.16), transparent 68%),
+    radial-gradient(ellipse 65% 50% at 88% 92%, rgba(107, 174, 74, 0.06), transparent 64%);
+}
+
+.bg-forest-deep {
+  background-color: var(--color-forest-900);
+  background-image:
+    radial-gradient(ellipse 75% 55% at 86% 18%, rgba(30, 77, 50, 0.72), transparent 65%),
+    radial-gradient(ellipse 60% 50% at 12% 88%, rgba(107, 174, 74, 0.1), transparent 62%);
+}
+
+/* GPU-composited horizontal marquee */
+@keyframes marquee-scroll {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-scroll 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+}
+
+/* Outlined display wordmark in footer */
+.wordmark-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.1px rgba(247, 243, 234, 0.18);
+}
+
+/* Thin brass range slider for impact calculator */
+input[type="range"].shrivana-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 3px;
+  border-radius: 9999px;
+  background: rgba(247, 243, 234, 0.24);
+  outline: none;
+}
+
+input[type="range"].shrivana-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: var(--color-brass-400);
+  border: 2.5px solid var(--color-forest-900);
+  box-shadow: 0 0 0 1px rgba(198, 161, 91, 0.7);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+input[type="range"].shrivana-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.14);
+}
+
+input[type="range"].shrivana-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: var(--color-brass-400);
+  border: 2.5px solid var(--color-forest-900);
+  box-shadow: 0 0 0 1px rgba(198, 161, 91, 0.7);
+  cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  input[type="range"].shrivana-slider {
+    height: 4px;
+  }
+  input[type="range"].shrivana-slider::-webkit-slider-thumb {
+    width: 24px;
+    height: 24px;
+  }
+  input[type="range"].shrivana-slider::-moz-range-thumb {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+/* Soft organic corner frame for About image */
+.blob-mask {
+  border-radius: 42% 58% 50% 50% / 44% 42% 58% 56%;
+}
+
+/* Hide scrollbars cleanly for horizontal snap strips */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
