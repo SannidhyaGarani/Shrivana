@@ -82,8 +82,11 @@ export const SITE = {
       'Eco-friendly and biodegradable plastic packaging solutions — polythene bags, carry bags, plastic bottles, flexible films, and waste management bags built for modern businesses.',
     signOffScript: 'Go Green, Go Sustainable',
     copyrightYear: 2026,
-    email: 'hello@shrivanaeco.com', // TODO: replace with verified business email
-    phone: '+91 98000 00000', // TODO: replace with verified business phone
+    email: 'shrivana.ecopackaging@gmail.com',
+    phone: '+91 88218 86222',
+    phoneSecondary: '+91 88218 85222',
+    whatsappNumber: '918821886222',
+    whatsappDisplay: '88218 86222',
     address: 'Industrial Design Park, Phase II, Pune, Maharashtra, India', // TODO: replace with verified address
     hours: 'Mon – Sat, 09:30 – 18:30 IST', // TODO: replace with verified hours
     socials: [
@@ -567,6 +570,36 @@ export const SITE = {
         caption: 'Precision matte forest-green screw cap and tactile speckled bottle wall.',
         image: '/images/wb-detail.webp',
         alt: 'Macro close-up of a speckled Shrivana hybrid plastic water bottle neck, matte forest-green cap, and circular emblem',
+      },
+    ],
+  },
+
+  customBranding: {
+    eyebrow: 'Custom Branding',
+    headlineLead: 'Your Brand on Every',
+    headlineAccent: 'Bag, Film & Bottle',
+    description:
+      'Build cohesive brand recognition across your biodegradable plastic packaging. Subject to order volume and production capability, we tailor print, colour, dimensions, and thickness around your requirements.',
+    options: [
+      {
+        number: '01',
+        title: 'Custom Logo Printing',
+        detail: 'Clean single or multi-colour printing on polythene bags, carry bags, garbage bag wraps, and plastic bottles.',
+      },
+      {
+        number: '02',
+        title: 'Sizes & Thickness',
+        detail: 'Configured bag widths, lengths, roll formats, bottle capacities, and film gauge suited to your application.',
+      },
+      {
+        number: '03',
+        title: 'Colours & Finishes',
+        detail: 'Matte, frosted, tinted, and brand-matched colour options across bags, closures, and flexible films.',
+      },
+      {
+        number: '04',
+        title: 'Private-Label Packs',
+        detail: 'Coordinated packaging runs for retail counters, hospitality groups, distributors, and commercial brands.',
       },
     ],
   },

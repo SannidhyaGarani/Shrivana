@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { CheckCircle2, Clock, Mail, MapPin, Phone } from 'lucide-react';
+import { CheckCircle2, Clock, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import { PageHeader } from '@/components/layout/PageHeader';
 import { Seo } from '@/components/ui/Seo';
 import { SITE } from '@/data/site';
@@ -12,6 +12,7 @@ export default function ContactPage() {
   const [product, setProduct] = useState<string>(SITE.products[0].name);
   const [message, setMessage] = useState('');
   const [error, setError] = useState('');
+  const [whatsappUrl, setWhatsappUrl] = useState('');
   const [sent, setSent] = useState(false);
 
   const handleSubmit = (e: FormEvent) => {
@@ -21,8 +22,22 @@ export default function ContactPage() {
       return;
     }
     setError('');
-    // TODO: POST inquiry to SITE.quoteApiEndpoint when live backend is ready
+    const lines = [
+      'Hello Shrivana Eco Packaging,',
+      '',
+      `Name: ${name.trim()}`,
+      company.trim() ? `Company: ${company.trim()}` : null,
+      `Email: ${email.trim()}`,
+      phone.trim() ? `Phone: ${phone.trim()}` : null,
+      `Packaging Category: ${product}`,
+      `Message: ${message.trim()}`,
+    ].filter(Boolean);
+    const url = `https://wa.me/${SITE.brand.whatsappNumber}?text=${encodeURIComponent(
+      lines.join('\n'),
+    )}`;
+    setWhatsappUrl(url);
     setSent(true);
+    window.open(url, '_blank', 'noopener,noreferrer');
   };
 
   return (
@@ -51,8 +66,8 @@ export default function ContactPage() {
                 Direct Contacts
               </h2>
               <p className="mt-3 text-xs leading-relaxed text-ink-muted">
-                Placeholder contact information — update verified details inside{' '}
-                <code className="rounded bg-ivory-200 px-1.5 py-0.5">src/data/site.ts</code>.
+                Submit the form to send your packaging brief straight to our WhatsApp business line
+                (<strong>{SITE.brand.whatsappDisplay}</strong>).
               </p>
             </div>
 
@@ -65,7 +80,12 @@ export default function ContactPage() {
                   <p className="text-xs font-semibold tracking-[0.16em] text-forest-700 uppercase">
                     Email
                   </p>
-                  <p className="mt-1 font-medium text-forest-900">{SITE.brand.email}</p>
+                  <a
+                    href={`mailto:${SITE.brand.email}`}
+                    className="mt-1 block break-all font-medium text-forest-900 transition hover:text-forest-700"
+                  >
+                    {SITE.brand.email}
+                  </a>
                 </div>
               </li>
               <li className="flex items-start gap-4">
@@ -74,9 +94,23 @@ export default function ContactPage() {
                 </span>
                 <div>
                   <p className="text-xs font-semibold tracking-[0.16em] text-forest-700 uppercase">
-                    Phone
+                    Phone / WhatsApp
                   </p>
-                  <p className="mt-1 font-medium text-forest-900">{SITE.brand.phone}</p>
+                  <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 font-medium text-forest-900">
+                    <a
+                      href={`tel:${SITE.brand.phone.replace(/\s+/g, '')}`}
+                      className="transition hover:text-forest-700"
+                    >
+                      88218 86222
+                    </a>
+                    <span className="text-ink-muted/60">/</span>
+                    <a
+                      href={`tel:${SITE.brand.phoneSecondary.replace(/\s+/g, '')}`}
+                      className="transition hover:text-forest-700"
+                    >
+                      88218 85222
+                    </a>
+                  </div>
                 </div>
               </li>
               <li className="flex items-start gap-4">
@@ -113,23 +147,34 @@ export default function ContactPage() {
                 <div className="py-12 text-center">
                   <CheckCircle2 className="mx-auto h-12 w-12 text-leaf-500" />
                   <h2 className="mt-4 font-display text-3xl text-forest-900">
-                    Thank you, {name}.
+                    Ready on WhatsApp, {name}.
                   </h2>
                   <p className="mx-auto mt-3 max-w-md text-sm text-ink-muted">
-                    Your inquiry regarding <strong>{product}</strong> has been recorded locally for
-                    preview. Wire <code className="text-forest-900">SITE.quoteApiEndpoint</code> to
-                    activate live email delivery.
+                    Your inquiry regarding <strong>{product}</strong> has been formatted for{' '}
+                    <strong>{SITE.brand.whatsappDisplay}</strong>. If WhatsApp did not open
+                    automatically, tap the button below.
                   </p>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setSent(false);
-                      setMessage('');
-                    }}
-                    className="mt-7 rounded-full bg-forest-900 px-7 py-3 text-sm font-semibold text-ivory-50"
-                  >
-                    Send Another Note
-                  </button>
+                  <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
+                    <a
+                      href={whatsappUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 rounded-full bg-brass-400 px-7 py-3 text-sm font-semibold text-forest-900 shadow-brass transition hover:bg-brass-300"
+                    >
+                      <MessageCircle className="h-4 w-4" />
+                      <span>Open in WhatsApp</span>
+                    </a>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setSent(false);
+                        setMessage('');
+                      }}
+                      className="rounded-full bg-forest-900 px-7 py-3 text-sm font-semibold text-ivory-50"
+                    >
+                      Send Another Note
+                    </button>
+                  </div>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} noValidate className="space-y-4">
@@ -203,6 +248,9 @@ export default function ContactPage() {
                           {p.name}
                         </option>
                       ))}
+                      <option value="Custom Branded Plastic Packaging">
+                        Custom Branded Plastic Packaging
+                      </option>
                       <option value="Custom Multi-Product System">
                         Custom Multi-Product System
                       </option>
@@ -217,16 +265,17 @@ export default function ContactPage() {
                       rows={4}
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
-                      placeholder="Share volume, SKU dimensions, target delivery window..."
+                      placeholder="Share volume, bag size, thickness, film width, bottle capacity, or branding needs..."
                       className="w-full resize-none rounded-xl border border-forest-900/15 bg-white/80 px-4 py-3 text-sm outline-none focus:border-forest-700"
                     />
                   </div>
                   {error && <p className="text-xs font-medium text-red-700">{error}</p>}
                   <button
                     type="submit"
-                    className="w-full rounded-full bg-brass-400 px-8 py-4 text-sm font-semibold text-forest-900 shadow-brass transition hover:bg-brass-300 sm:w-auto"
+                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-brass-400 px-8 py-4 text-sm font-semibold text-forest-900 shadow-brass transition hover:bg-brass-300 sm:w-auto"
                   >
-                    Send Inquiry
+                    <MessageCircle className="h-4 w-4" />
+                    <span>Send via WhatsApp</span>
                   </button>
                 </form>
               )}

@@ -1,5 +1,5 @@
 import { useEffect, useState, type FormEvent } from 'react';
-import { CheckCircle2, X } from 'lucide-react';
+import { CheckCircle2, MessageCircle, X } from 'lucide-react';
 import { SITE } from '@/data/site';
 
 interface QuoteModalProps {
@@ -31,6 +31,7 @@ export function QuoteModal({ open, onClose, defaultProduct = '' }: QuoteModalPro
     message: '',
   });
   const [errors, setErrors] = useState<Errors>({});
+  const [whatsappUrl, setWhatsappUrl] = useState('');
   const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
@@ -74,8 +75,23 @@ export function QuoteModal({ open, onClose, defaultProduct = '' }: QuoteModalPro
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
     if (!validate()) return;
-    // TODO: POST form payload to SITE.quoteApiEndpoint when backend API is connected
+    const lines = [
+      'Hello Shrivana Eco Packaging,',
+      '',
+      `Name: ${form.name.trim()}`,
+      form.company.trim() ? `Company: ${form.company.trim()}` : null,
+      `Email: ${form.email.trim()}`,
+      form.phone.trim() ? `Phone: ${form.phone.trim()}` : null,
+      `Product: ${form.product}`,
+      `Volume: ${form.quantity}`,
+      `Brief: ${form.message.trim()}`,
+    ].filter(Boolean);
+    const url = `https://wa.me/${SITE.brand.whatsappNumber}?text=${encodeURIComponent(
+      lines.join('\n'),
+    )}`;
+    setWhatsappUrl(url);
     setSubmitted(true);
+    window.open(url, '_blank', 'noopener,noreferrer');
   };
 
   const resetAndClose = () => {
@@ -120,17 +136,27 @@ export function QuoteModal({ open, onClose, defaultProduct = '' }: QuoteModalPro
               Thank you, <span className="italic text-forest-700">{form.name}</span>.
             </h2>
             <p className="mx-auto mt-3 max-w-md text-xs leading-relaxed text-ink-muted sm:text-sm">
-              Your brief for <strong>{form.product}</strong> ({form.quantity}) was captured locally
-              for preview. Connect <code className="rounded bg-ivory-200 px-1 py-0.5">SITE.quoteApiEndpoint</code> to
-              enable live email delivery.
+              Your brief for <strong>{form.product}</strong> ({form.quantity}) is ready for WhatsApp{' '}
+              (<strong>{SITE.brand.whatsappDisplay}</strong>).
             </p>
-            <button
-              type="button"
-              onClick={resetAndClose}
-              className="mt-6 rounded-full bg-forest-900 px-6 py-2.5 text-sm font-medium text-ivory-50 hover:bg-forest-700"
-            >
-              Return to Site
-            </button>
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-full bg-brass-400 px-6 py-2.5 text-sm font-semibold text-forest-900 shadow-brass hover:bg-brass-300"
+              >
+                <MessageCircle className="h-4 w-4" />
+                <span>Open in WhatsApp</span>
+              </a>
+              <button
+                type="button"
+                onClick={resetAndClose}
+                className="rounded-full bg-forest-900 px-6 py-2.5 text-sm font-medium text-ivory-50 hover:bg-forest-700"
+              >
+                Return to Site
+              </button>
+            </div>
           </div>
         ) : (
           <>
@@ -221,6 +247,9 @@ export function QuoteModal({ open, onClose, defaultProduct = '' }: QuoteModalPro
                         {p.name}
                       </option>
                     ))}
+                    <option value="Custom Branded Plastic Packaging">
+                      Custom Branded Plastic Packaging
+                    </option>
                     <option value="Custom Multi-Product System">Custom Multi-Product System</option>
                   </select>
                 </div>
@@ -258,12 +287,15 @@ export function QuoteModal({ open, onClose, defaultProduct = '' }: QuoteModalPro
               </div>
 
               <div className="flex flex-col-reverse items-start justify-between gap-3 pt-1 sm:flex-row sm:items-center">
-                <p className="text-[11px] text-ink-muted">Demo form — API TODO in site.ts.</p>
+                <p className="text-[11px] text-ink-muted">
+                  Sends directly to WhatsApp ({SITE.brand.whatsappDisplay}).
+                </p>
                 <button
                   type="submit"
-                  className="w-full rounded-full bg-brass-400 px-6 py-2.5 text-sm font-semibold text-forest-900 shadow-brass transition hover:bg-brass-300 sm:w-auto"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-brass-400 px-6 py-2.5 text-sm font-semibold text-forest-900 shadow-brass transition hover:bg-brass-300 sm:w-auto"
                 >
-                  Submit Request
+                  <MessageCircle className="h-4 w-4" />
+                  <span>Send via WhatsApp</span>
                 </button>
               </div>
             </form>

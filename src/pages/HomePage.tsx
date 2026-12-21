@@ -8,6 +8,7 @@ import { AboutSection } from '@/components/sections/AboutSection';
 import { ProcessSection } from '@/components/sections/ProcessSection';
 import { ImpactSection } from '@/components/sections/ImpactSection';
 import { IndustriesSection } from '@/components/sections/IndustriesSection';
+import { CustomBrandingSection } from '@/components/sections/CustomBrandingSection';
 import { TestimonialsSection } from '@/components/sections/TestimonialsSection';
 import { CtaSection } from '@/components/sections/CtaSection';
 
@@ -41,6 +42,7 @@ export default function HomePage() {
       <ProcessSection />
       <ImpactSection />
       <IndustriesSection />
+      <CustomBrandingSection />
       <TestimonialsSection />
       <CtaSection />
     </>

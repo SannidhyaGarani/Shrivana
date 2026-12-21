@@ -6,6 +6,7 @@ import { Navbar } from '@/components/layout/Navbar';
 import { Footer } from '@/components/layout/Footer';
 import { QuoteModal } from '@/components/ui/QuoteModal';
 import { VideoModal } from '@/components/ui/VideoModal';
+import { WhatsAppFloat } from '@/components/ui/WhatsAppFloat';
 
 const HomePage = lazy(() => import('@/pages/HomePage'));
 const AboutPage = lazy(() => import('@/pages/AboutPage'));
@@ -78,6 +79,7 @@ export function App() {
             </Suspense>
           </main>
           <Footer />
+          <WhatsAppFloat />
           <GlobalModals />
         </BrowserRouter>
       </ModalProvider>
