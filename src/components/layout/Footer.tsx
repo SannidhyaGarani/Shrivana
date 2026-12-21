@@ -55,8 +55,8 @@ export function Footer() {
               </div>
             </div>
             <p className="mt-3 max-w-xs text-xs leading-relaxed text-ivory-50/65">
-              {SITE.brand.tagline}. Unbleached kraft, bagasse, and molded-fiber systems for modern
-              brands.
+              {SITE.brand.tagline}. Eco-friendly and biodegradable plastic packaging solutions for
+              modern businesses.
             </p>
             <div className="mt-4 hidden items-center gap-2 sm:flex">
               {SITE.brand.socials.map((s) => (
@@ -110,7 +110,7 @@ export function Footer() {
               Stay Connected
             </h3>
             <p className="mt-2.5 text-xs text-ivory-50/65">
-              Material notes &amp; new sustainable product drops.
+              Product updates &amp; biodegradable plastic packaging news.
             </p>
             <form onSubmit={handleSubscribe} noValidate className="mt-3">
               <label htmlFor="footer-email" className="sr-only">

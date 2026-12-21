@@ -163,14 +163,14 @@ export default function ProductDetailPage() {
             </div>
           </div>
           <p className="mt-3 text-[11px] text-ink-muted">
-            * Placeholder specifications from concept — confirm exact tolerances, food-contact
-            approvals, and pricing in formal quotation.
+            * Confirm exact specifications, thickness, material composition, biodegradation test
+            conditions, and pricing in formal quotation.
           </p>
         </div>
       </section>
 
       {/* Extra Visual Gallery for Hybrid Eco Water Bottles */}
-      {product.slug === 'eco-bottles-containers' && (
+      {product.id === 'bottles' && (
         <section className="border-t border-forest-900/10 bg-kraft-paper py-10 md:py-14">
           <div className="mx-auto max-w-7xl px-5 sm:px-8">
             <div className="mb-6 flex flex-wrap items-end justify-between gap-2">

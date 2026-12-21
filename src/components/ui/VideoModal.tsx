@@ -10,20 +10,20 @@ interface VideoModalProps {
 const CHAPTERS = [
   {
     index: '01',
-    title: 'Reclaimed Botanical Fibers',
-    caption: 'Sugarcane bagasse and responsibly managed kraft pulp begin the cycle.',
-    image: '/images/material-kraft.webp',
+    title: 'Biodegradable Polymer Technology',
+    caption: 'Formulating flexible resins and eco-friendly blends for responsible plastic packaging.',
+    image: '/images/material-bagasse.webp',
   },
   {
     index: '02',
-    title: 'Sculpted for Tactile Luxury',
-    caption: 'Precision molding forms bottles, food bowls, and structural inserts.',
+    title: 'Built for Everyday Strength',
+    caption: 'Polythene bags, carry bags, plastic bottles, flexible films, and waste management bags.',
     image: '/images/p-bottles.webp',
   },
   {
     index: '03',
-    title: 'Crafted to Return Gently',
-    caption: 'Soy inks, unbleached boards, and mono-material designs protect tomorrow.',
+    title: 'Designed for Modern Brands',
+    caption: 'Customised sizes, thicknesses, colours, and clean brand printing across formats.',
     image: '/images/about-hands.webp',
   },
 ];

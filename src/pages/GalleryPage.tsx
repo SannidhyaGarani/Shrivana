@@ -13,25 +13,25 @@ interface GalleryItem {
 }
 
 const GALLERY_ITEMS: GalleryItem[] = [
-  { id: 'wb1', title: 'Forest Edition Water Bottles', category: 'Water Bottles', image: '/images/wb-hero-scene.webp', alt: 'Shrivana hybrid eco-friendly water bottles on sunlit travertine in deep forest backdrop' },
-  { id: 'wb2', title: 'Three Natural Bio-Tones', category: 'Water Bottles', image: '/images/wb-lineup.webp', alt: 'Kraft-tan, ivory speckle, and sage hybrid eco water bottle lineup' },
-  { id: 'wb3', title: 'Plant Fiber & Polymer Blend', category: 'Water Bottles', image: '/images/wb-material-mix.webp', alt: 'Material blend collage showing plant pulp, kraft fiber, and hybrid eco water bottle' },
-  { id: 'wb4', title: 'Speckled Cap & Neck Detail', category: 'Water Bottles', image: '/images/wb-detail.webp', alt: 'Macro close-up of Shrivana hybrid eco water bottle shoulder, cap, and circular logo' },
-  { id: 'wb5', title: 'Travertine Bottle Still Life', category: 'Water Bottles', image: '/images/wb-lifestyle.webp', alt: 'Editorial sunlit study of Shrivana hybrid eco water bottles on travertine with leaf' },
-  { id: 'g1', title: 'Hybrid Eco Water Bottles', category: 'Products', image: '/images/p-bottles.webp', alt: 'Cream speckled Shrivana hybrid eco water bottles with green caps' },
-  { id: 'g2', title: 'Kraft Stand-Up Pouch', category: 'Products', image: '/images/p-pouches.webp', alt: 'Unbleached kraft stand-up pouch with Shrivana logo' },
-  { id: 'g3', title: 'Corrugated Mailer Carton', category: 'Products', image: '/images/p-boxes.webp', alt: 'Kraft corrugated shipping box with Shrivana logo' },
-  { id: 'g4', title: 'Bagasse Food Bowls', category: 'Products', image: '/images/p-food.webp', alt: 'Natural sugarcane bagasse takeaway bowls and kraft cartons' },
-  { id: 'g5', title: 'Double-Wall Coffee Cups', category: 'Products', image: '/images/p-cups.webp', alt: 'Forest-green and kraft eco paper coffee cups with lids' },
-  { id: 'g6', title: 'Culinary Tableware', category: 'Industries', image: '/images/industry-food.webp', alt: 'Food and beverage sustainable table still life' },
-  { id: 'g7', title: 'Apothecary Packaging', category: 'Industries', image: '/images/industry-pharma.webp', alt: 'Pharmaceutical kraft cartons and molded capsule tray' },
-  { id: 'g8', title: 'Plastic-Free Unboxing', category: 'Industries', image: '/images/industry-ecommerce.webp', alt: 'E-commerce kraft boxes sealed with paper tape' },
-  { id: 'g9', title: 'Clean Beauty Coffret', category: 'Industries', image: '/images/industry-cosmetics.webp', alt: 'Skincare serum and molded fiber box on travertine stone' },
-  { id: 'g10', title: 'Boutique Retail Display', category: 'Industries', image: '/images/industry-retail.webp', alt: 'Kraft carry bags and forest-green retail gift boxes' },
-  { id: 'g11', title: 'Deckled Kraft Fibers', category: 'Materials', image: '/images/material-kraft.webp', alt: 'Macro layers of torn unbleached kraft paper' },
-  { id: 'g12', title: 'Wet-Pressed Recycled Pulp', category: 'Materials', image: '/images/material-pulp.webp', alt: 'Macro surface of molded recycled paper pulp' },
-  { id: 'g13', title: 'Sugarcane Bagasse Grain', category: 'Materials', image: '/images/material-bagasse.webp', alt: 'Macro view of golden-ivory sugarcane bagasse fibers' },
-  { id: 'g14', title: 'Sapling & Soil', category: 'Materials', image: '/images/about-hands.webp', alt: 'Cupped hands holding a green sapling in dark soil' },
+  { id: 'p1', title: 'Biodegradable Polythene Bags', category: 'Products', image: '/images/p-polythene.webp', alt: 'Frosted matte pale-sage biodegradable polythene zip-seal bags with Shrivana logo' },
+  { id: 'p2', title: 'Eco-Friendly Plastic Carry Bags', category: 'Products', image: '/images/p-carrybags.webp', alt: 'Matte ivory-sage biodegradable plastic carry bag with die-cut handle and Shrivana logo' },
+  { id: 'p3', title: 'Hybrid Eco Plastic Bottles', category: 'Products', image: '/images/p-bottles.webp', alt: 'Cream speckled Shrivana eco-friendly plastic water bottles with deep forest-green caps' },
+  { id: 'p4', title: 'Flexible Packaging Film Rolls', category: 'Products', image: '/images/p-flexible.webp', alt: 'Two rolls of frosted translucent biodegradable flexible plastic packaging film' },
+  { id: 'p5', title: 'Garbage & Waste Management Bags', category: 'Products', image: '/images/p-garbage.webp', alt: 'Rolls of matte forest-green biodegradable garbage bags with Shrivana logo wrap' },
+  { id: 'wb1', title: 'Forest Edition Water Bottles', category: 'Water Bottles', image: '/images/wb-hero-scene.webp', alt: 'Shrivana hybrid eco-friendly plastic water bottles on travertine in forest backdrop' },
+  { id: 'wb2', title: 'Three Bio-Tone Finishes', category: 'Water Bottles', image: '/images/wb-lineup.webp', alt: 'Lineup of three Shrivana hybrid eco-friendly plastic water bottles' },
+  { id: 'wb3', title: 'Polymer & Eco Filler Blend', category: 'Water Bottles', image: '/images/wb-material-mix.webp', alt: 'Materials-lab flat-lay showing polymer pellets and hybrid eco plastic water bottle' },
+  { id: 'wb4', title: 'Speckled Cap & Neck Detail', category: 'Water Bottles', image: '/images/wb-detail.webp', alt: 'Macro close-up of Shrivana hybrid eco plastic water bottle neck and green cap' },
+  { id: 'wb5', title: 'Travertine Bottle Still Life', category: 'Water Bottles', image: '/images/wb-lifestyle.webp', alt: 'Sunlit studio view of Shrivana hybrid eco plastic water bottles on travertine' },
+  { id: 'i1', title: 'Retail Carry Bag Display', category: 'Industries', image: '/images/industry-retail.webp', alt: 'Boutique shelf featuring matte ivory and forest-green biodegradable plastic carry bags' },
+  { id: 'i2', title: 'Food & Hospitality Packaging', category: 'Industries', image: '/images/industry-food.webp', alt: 'Hospitality tabletop with flexible plastic wrap roll, dry-goods pouches, and eco water bottle' },
+  { id: 'i3', title: 'Healthcare & Hygiene Supplies', category: 'Industries', image: '/images/industry-pharma.webp', alt: 'Healthcare flat-lay with frosted polythene bags, plastic bottles, and sage liner rolls' },
+  { id: 'i4', title: 'E-commerce Films & Polybags', category: 'Industries', image: '/images/industry-ecommerce.webp', alt: 'Dispatch table with frosted biodegradable plastic film rolls and self-seal polybags' },
+  { id: 'i5', title: 'Waste Management Liners', category: 'Industries', image: '/images/industry-waste.webp', alt: 'Minimalist utility interior with forest-green garbage bag rolls and lined waste bin' },
+  { id: 'm1', title: 'Biodegradable Polymer Pellets', category: 'Materials', image: '/images/material-bagasse.webp', alt: 'Macro view of translucent ivory and sage biodegradable polymer resin granules' },
+  { id: 'm2', title: 'Frosted Flexible Film', category: 'Materials', image: '/images/material-pulp.webp', alt: 'Macro close-up of silky frosted matte translucent biodegradable plastic film layers' },
+  { id: 'm3', title: 'Custom Printed Film Surface', category: 'Materials', image: '/images/material-kraft.webp', alt: 'Close-up of crisp Shrivana branding printed on matte biodegradable plastic carry bag' },
+  { id: 'm4', title: 'Sapling & Soil', category: 'Materials', image: '/images/about-hands.webp', alt: 'Cupped hands holding a green sapling in dark soil' },
 ];
 
 const FILTERS = ['All', 'Water Bottles', 'Products', 'Industries', 'Materials'] as const;
@@ -47,14 +47,14 @@ export default function GalleryPage() {
     <>
       <Seo
         title="Gallery — Shrivana Eco Packaging"
-        description="Visual study of Shrivana's sustainable packaging mockups, botanical material macros, and industry applications."
+        description="Visual archive of Shrivana's eco-friendly and biodegradable plastic bags, carry bags, plastic bottles, flexible films, and waste management bags."
       />
       <PageHeader
         number="05"
         eyebrow="Visual Archive"
-        titleLead="Material &"
-        titleAccent="Packaging Gallery"
-        description="Filter across product silhouettes, raw fiber macro textures, and real-world industry vignettes."
+        titleLead="Product &"
+        titleAccent="Material Gallery"
+        description="Browse biodegradable polythene bags, carry bags, hybrid plastic water bottles, flexible packaging films, and waste management solutions."
       />
 
       <section className="bg-kraft-paper py-12 md:py-16">

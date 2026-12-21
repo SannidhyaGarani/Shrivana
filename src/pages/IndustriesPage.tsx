@@ -13,14 +13,14 @@ export default function IndustriesPage() {
     <>
       <Seo
         title="Industries — Shrivana Eco Packaging"
-        description="Tailored sustainable packaging systems for Food & Beverage, Pharmaceuticals, E-commerce, Cosmetics, and Retail brands."
+        description="Eco-friendly and biodegradable plastic packaging solutions for Retail, Food & Hospitality, Healthcare & Hygiene, E-commerce, and Waste Management."
       />
       <PageHeader
         number="04"
         eyebrow="Applications"
         titleLead="Serving Diverse"
         titleAccent="Industries"
-        description="Different sectors demand distinct protection, barrier profiles, and shelf expression. Here is how Shrivana adapts plant-derived materials across industries."
+        description="Different sectors require distinct strength, flexibility, and containment standards. Here is how Shrivana supplies tailored plastic packaging across industries."
       />
 
       <section className="bg-kraft-paper py-12 md:py-16">

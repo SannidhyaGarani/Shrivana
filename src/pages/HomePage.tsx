@@ -15,8 +15,8 @@ export default function HomePage() {
   return (
     <>
       <Seo
-        title="Shrivana Eco Packaging — Sustainable Packaging Solutions"
-        description="Pack Today. Protect Tomorrow. Eco-friendly bottles, kraft pouches, corrugated boxes, bagasse food containers, and beverage cups crafted for a greener future."
+        title="Shrivana Eco Packaging — Eco-Friendly & Biodegradable Plastic Packaging"
+        description="Pack Today. Protect Tomorrow. Eco-friendly and biodegradable plastic packaging solutions — polythene bags, carry bags, plastic bottles, flexible films, and garbage bags."
       />
       <HeroSection />
       <SectionDivider

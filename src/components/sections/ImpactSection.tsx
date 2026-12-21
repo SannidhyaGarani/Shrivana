@@ -50,7 +50,7 @@ export function ImpactSection() {
                   Our Impact <span className="italic text-brass-400">in Numbers</span>
                 </h2>
                 <p className="mt-1.5 text-[10.5px] text-ivory-50/58 sm:text-[11px]">
-                  Illustrative benchmarks — edit verified LCA values in site.ts.
+                  Overview — biodegradation depends on composition and environment.
                 </p>
               </div>
 
@@ -121,7 +121,7 @@ export function ImpactSection() {
               <div className="mt-4 grid grid-cols-2 gap-4 sm:flex sm:flex-wrap sm:items-center sm:justify-between">
                 <div className="rounded-xl bg-forest-900/50 px-3 py-2.5 sm:rounded-none sm:bg-transparent sm:p-0">
                   <p className="text-[9.5px] tracking-[0.12em] text-ivory-50/60 uppercase sm:text-[10px]">
-                    Plastic Avoided
+                    Est. Material Weight
                   </p>
                   <p className="mt-0.5 font-display text-xl text-leaf-400 sm:text-2xl">
                     {kgPlasticSaved.toLocaleString(undefined, { maximumFractionDigits: 0 })} kg
@@ -129,14 +129,14 @@ export function ImpactSection() {
                 </div>
                 <div className="rounded-xl bg-forest-900/50 px-3 py-2.5 sm:rounded-none sm:bg-transparent sm:p-0">
                   <p className="text-[9.5px] tracking-[0.12em] text-ivory-50/60 uppercase sm:text-[10px]">
-                    CO₂e Differential
+                    Indicative Factor
                   </p>
                   <p className="mt-0.5 font-display text-xl text-ivory-50 sm:text-2xl">
                     {kgCo2Estimated.toLocaleString(undefined, { maximumFractionDigits: 0 })} kg
                   </p>
                 </div>
                 <p className="col-span-2 text-[10px] leading-relaxed text-ivory-50/50 sm:max-w-xs">
-                  * Illustrative estimate (18 g plastic/unit). Update factors in site.ts.
+                  * {calc.disclaimer}
                 </p>
               </div>
             </div>

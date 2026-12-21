@@ -29,14 +29,14 @@ export default function ContactPage() {
     <>
       <Seo
         title="Contact Us — Shrivana Eco Packaging"
-        description="Reach the Shrivana Eco Packaging team for custom quotes, material swatch kits, MOQs, and export inquiries."
+        description="Reach the Shrivana Eco Packaging team for custom quotes on biodegradable polythene bags, carry bags, plastic bottles, flexible films, and garbage bags."
       />
       <PageHeader
         number="06"
         eyebrow="Get in Touch"
         titleLead="Let's Talk"
         titleAccent="Packaging"
-        description="Whether you are transitioning an entire SKU lineup or piloting your first plastic-free mailer, share your brief and our team will respond promptly."
+        description="Share your bag dimensions, thickness, bottle volume, roll width, or custom printing requirements — our team will respond promptly."
       />
 
       <section className="bg-kraft-paper py-12 md:py-16">

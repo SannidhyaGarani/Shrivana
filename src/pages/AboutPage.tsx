@@ -14,14 +14,14 @@ export default function AboutPage() {
     <>
       <Seo
         title="About Us — Shrivana Eco Packaging"
-        description="Learn how Shrivana Eco Packaging pairs agricultural fibers, unbleached kraft architecture, and calm material discipline to replace single-use plastics."
+        description="Learn how Shrivana Eco Packaging develops eco-friendly and biodegradable plastic packaging focused on material innovation, functionality, and responsible choices."
       />
       <PageHeader
         number="01"
         eyebrow="About Shrivana"
         titleLead="Packaging with a"
         titleAccent="Purpose"
-        description="We believe sustainable packaging should never feel like a compromise. Shrivana blends tactile botanical materials with industrial precision for brands shaping a calmer, cleaner tomorrow."
+        description="We focus on eco-friendly and biodegradable plastic packaging — combining material innovation with practical performance for retail, commercial, and everyday requirements."
       />
 
       <section className="bg-kraft-paper py-12 md:py-16">
@@ -43,16 +43,16 @@ export default function AboutPage() {
               Our Philosophy
             </p>
             <h2 className="mt-3 font-display text-3xl leading-tight text-forest-900 sm:text-5xl">
-              Designed like a materials lab, <span className="italic text-forest-700">grounded in nature</span>.
+              Practical plastic packaging, <span className="italic text-forest-700">reconsidered</span>.
             </h2>
             <p className="mt-6 text-base leading-relaxed text-ink-muted">
               {SITE.about.scrollRevealText}
             </p>
             <p className="mt-4 text-base leading-relaxed text-ink-muted">
-              Every brief begins with two questions: how can this format protect the product better
-              in transit, and how cleanly can it re-enter the recycling or composting stream after
-              unboxing? From custom molded-pulp inserts to unbleached kraft mailers, our catalog is
-              structured around material clarity rather than glossy lamination.
+              Every requirement starts with functionality and material clarity: reliable thickness,
+              clean sealing, convenient handling, and exploring more responsible plastic
+              alternatives across polythene bags, carry bags, plastic bottles, flexible packaging
+              films, and waste management bags.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-6 border-t border-forest-900/12 pt-8">
               <LogoEmblem variant="full-color" className="h-12 w-12" />

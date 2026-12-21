@@ -135,14 +135,14 @@ export function WaterBottleShowcase() {
             <div className="mt-5 flex flex-wrap items-center gap-3">
               <button
                 type="button"
-                onClick={() => openQuote('Eco Bottles & Water Bottles')}
+                onClick={() => openQuote('Plastic Bottles')}
                 className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-brass-400 px-5 py-3 font-sans text-xs font-semibold text-forest-900 shadow-brass transition hover:-translate-y-0.5 hover:bg-brass-300 sm:flex-none sm:text-sm"
               >
                 <span>Quote Water Bottles</span>
                 <ArrowRight className="h-4 w-4" />
               </button>
               <Link
-                to="/products/eco-bottles-containers"
+                to="/products/plastic-bottles"
                 className="inline-flex items-center justify-center gap-1.5 rounded-full border border-ivory-50/24 px-5 py-3 font-sans text-xs font-medium text-ivory-50 transition hover:border-brass-400/60 hover:text-brass-300 sm:text-sm"
               >
                 <span>View Specs</span>

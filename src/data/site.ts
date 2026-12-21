@@ -61,7 +61,7 @@ export interface ImpactStat {
   displayValue: string;
   label: string;
   detail: string;
-  /** TODO: replace with verified audited environmental metrics */
+  /** TODO: replace with verified audited data */
   isPlaceholder: boolean;
 }
 
@@ -76,10 +76,10 @@ export const SITE = {
     shortName: 'SHRIVANA',
     tagline: 'Sustainable Packaging Solutions',
     heroEyebrow: 'Pack Today. Protect Tomorrow.',
-    heroHeadlineLead: 'Sustainable Packaging',
+    heroHeadlineLead: 'Eco-Friendly Plastic',
     heroHeadlineAccent: 'for a Greener Future',
     heroDescription:
-      'Innovative, eco-friendly and biodegradable packaging solutions crafted for modern brands committed to a cleaner planet.',
+      'Eco-friendly and biodegradable plastic packaging solutions — polythene bags, carry bags, plastic bottles, flexible films, and waste management bags built for modern businesses.',
     signOffScript: 'Go Green, Go Sustainable',
     copyrightYear: 2026,
     email: 'hello@shrivanaeco.com', // TODO: replace with verified business email
@@ -110,136 +110,151 @@ export const SITE = {
   trustBadges: [
     {
       id: 'eco',
-      label: 'Eco-Friendly & Biodegradable',
+      label: 'Biodegradable Material Tech',
       icon: 'leaf',
     },
     {
       id: 'recyclable',
-      label: '100% Recyclable Packaging', // TODO: replace with verified recyclability scope per SKU
+      label: 'Responsible Plastic Solutions',
       icon: 'recycle',
     },
     {
       id: 'quality',
-      label: 'Premium Quality & Safety',
+      label: 'Consistent Quality & Strength',
       icon: 'shield',
     },
     {
       id: 'partner',
-      label: 'Your Trusted Packaging Partner',
+      label: 'Customised Plastic Packaging',
       icon: 'handshake',
     },
   ],
 
   products: [
     {
-      id: 'bottles',
+      id: 'polythene',
       number: '01',
-      slug: 'eco-bottles-containers',
-      name: 'Eco Bottles & Water Bottles',
-      shortName: 'Eco Bottles',
-      tagline: 'Hybrid eco water bottles blending plant fiber with recyclable plastic.',
+      slug: 'biodegradable-polythene-bags',
+      name: 'Biodegradable Polythene Bags',
+      shortName: 'Polythene Bags',
+      tagline: 'Flexible polythene bags designed with biodegradable material technology.',
       description:
-        'Our signature eco-friendly water bottles combine durable, food-grade recyclable plastic with natural plant-fiber composite materials to lower virgin plastic reliance without sacrificing strength or leak-proof safety.',
+        'Practical, everyday polythene packaging designed for dependable containment across retail, commercial, and general packaging needs — exploring more responsible alternatives for plastic packaging.',
       longDescription:
-        'Crafted specifically for hydration brands, hospitality, events, and everyday carry, Shrivana Eco Water Bottles are manufactured using a hybrid material blend — pairing food-grade recyclable polymer structure with natural plant-based eco-friendly fiber fillers. The result is a tactile matte speckled finish, dependable drop resistance, and leak-proof screw closures that help brands cut virgin fossil plastic per bottle. Confirm exact bio-blend percentage and local recycling/disposal guidance per SKU prior to commercial launch.',
-      image: '/images/p-bottles.webp',
-      alt: 'Two speckled cream hybrid eco-friendly Shrivana water bottles with matte forest-green screw caps on ivory travertine stone beside a fresh leaf',
-      specs: ['Hybrid Bio-Blend', 'Food-Grade Safe', 'Leak-Proof Cap'], // TODO: verify exact blend % and food-grade certs per SKU
+        'Our Biodegradable Polythene Bags are developed for businesses seeking flexible, lightweight plastic packaging without compromising everyday usability. Suitable for packing goods, garments, dry essentials, and commercial supplies, each bag can be configured in custom dimensions, thickness, and printing subject to production capability. Biodegradation performance depends on material composition and environmental conditions.',
+      image: '/images/p-polythene.webp',
+      alt: 'Frosted matte pale-sage biodegradable polythene packaging bags arranged on warm ivory stone with the Shrivana logo',
+      specs: ['Flexible Poly', 'Custom Thickness', 'Logo Printing'],
       materials: [
-        'Eco-Friendly Plant Fiber Composite', // TODO: specify exact natural fiber (e.g. wheat straw / rice husk / bagasse / cellulose)
-        'Recyclable Food-Grade Polymer Mix', // TODO: specify exact resin type & % ratio
-        'Leak-Proof Matte Screw Closure',
+        'Biodegradable Polymer Formulation', // TODO: confirm exact resin/additive formulation per SKU
+        'Moisture-Resistant Flexible Film',
+        'Custom Gauge & Finish Options',
       ],
-      applications: ['Drinking Water Brands', 'Hotels & Hospitality', 'Corporate Gifting', 'Skincare & Wellness'],
-      dimensions: ['250 ml compact', '500 ml daily bottle', '750 ml active', '1 L carafe'], // TODO: confirm exact SKU sizes
-      leadTime: '3–4 weeks from approved artwork', // TODO: replace with verified lead time
-      moq: '2,500 units per SKU', // TODO: replace with verified MOQ
-      printOptions: ['Direct brand logo print', 'Debossed shoulder mark', 'Custom bio-tone tint'],
+      applications: ['Retail Packing', 'Garments & Textiles', 'Commercial Supplies', 'General Packaging'],
+      dimensions: ['Small utility bags', 'Medium flat & gusseted', 'Custom lengths & widths'], // TODO: confirm exact stock sizes
+      leadTime: 'Confirmed on quotation', // TODO: replace with verified lead time
+      moq: 'Confirmed per size & print', // TODO: replace with verified MOQ
+      printOptions: ['Custom brand printing', 'Single or multi-colour ink', 'Plain frosted or tinted finish'],
     },
     {
-      id: 'pouches',
+      id: 'carrybags',
       number: '02',
-      slug: 'eco-pouches-bags',
-      name: 'Eco Pouches & Bags',
-      shortName: 'Eco Pouches',
-      tagline: 'Unbleached kraft stand-up pouches engineered for freshness.',
+      slug: 'eco-friendly-plastic-carry-bags',
+      name: 'Eco-Friendly Plastic Carry Bags',
+      shortName: 'Carry Bags',
+      tagline: 'Durable plastic carry bags crafted for retail, shopping, and commerce.',
       description:
-        'High-barrier unbleached kraft stand-up zipper pouches and flat-bottom bags crafted to preserve aroma and crunch without plastic clutter.',
+        'Clean, reliable retail carry bags combining flexible load-bearing performance with biodegradable plastic material options for supermarkets, stores, and commercial counters.',
       longDescription:
-        'Built for coffee roasters, specialty teas, dry snacks, pet nutrition, and botanical powders, our unbleached kraft pouches combine natural paper tactility with tear notches, resealable zippers, and optional matte oxygen-barrier layers. Crisp flexographic printing renders your brand mark cleanly across natural fibers.',
-      image: '/images/p-pouches.webp',
-      alt: 'Tall unbleached kraft stand-up zipper pouch displaying the Shrivana Eco Packaging circular logo flanked by botanical leaves',
-      specs: ['Unbleached Kraft', 'Resealable Zip', 'High Barrier'],
-      materials: ['FSC-sourced Kraft Paper', 'Plant-derived Liner', 'Kraft Carry Cord'],
-      applications: ['Coffee & Tea', 'Dry Snacks', 'Spices & Grains', 'Boutique Retail'],
-      dimensions: ['100 g flat pouch', '250 g stand-up', '500 g gusseted', '1 kg block bottom'],
-      leadTime: '2–3 weeks from approved dieline', // TODO: replace with verified lead time
-      moq: '5,000 units per SKU', // TODO: replace with verified MOQ
-      printOptions: ['Water-based flexo', 'Matte botanical spot finish', 'Custom window die-cut'],
+        'Designed for everyday retail and commercial handling, Shrivana Eco-Friendly Plastic Carry Bags offer convenient grip, tear resistance, and crisp brand visibility across die-cut, loop-handle, and vest-style formats. Available in custom colours, thicknesses, and printed branding subject to actual production capabilities. Note: biodegradation, compostability, and recyclability are distinct properties and depend on material composition and local conditions.',
+      image: '/images/p-carrybags.webp',
+      alt: 'Matte ivory-sage biodegradable plastic retail carry bag with clean handle displaying the Shrivana Eco Packaging logo',
+      specs: ['Retail Ready', 'Die-Cut & Handle', 'Custom Colours'],
+      materials: [
+        'Biodegradable Plastic Blend', // TODO: confirm exact material specification per SKU
+        'Load-Bearing Flexible Film',
+        'Optional Reinforced Handle Formats',
+      ],
+      applications: ['Retail Stores', 'Supermarkets', 'Garment Boutiques', 'Commercial Takeaway'],
+      dimensions: ['Compact boutique sizes', 'Standard grocery & retail', 'Heavy-duty commercial carry'], // TODO: confirm exact sizes
+      leadTime: 'Confirmed on quotation', // TODO: replace with verified lead time
+      moq: 'Confirmed per size & print', // TODO: replace with verified MOQ
+      printOptions: ['Front & back brand print', 'Matte or smooth finish', 'Custom bag tint colours'],
     },
     {
-      id: 'boxes',
+      id: 'bottles',
       number: '03',
-      slug: 'eco-boxes-cartons',
-      name: 'Eco Boxes & Cartons',
-      shortName: 'Eco Boxes',
-      tagline: 'Architectural corrugated mailers and rigid folding cartons.',
+      slug: 'plastic-bottles',
+      name: 'Plastic Bottles',
+      shortName: 'Plastic Bottles',
+      tagline: 'Plastic bottles combining eco-friendly material blends with everyday durability.',
       description:
-        'Precision-cut unbleached corrugated shipping boxes and gift cartons engineered for unforgettable unboxing with minimal material waste.',
+        'Lightweight, leak-proof plastic water bottles and containers offered in varied shapes, sizes, and branding options — crafted with a blend of eco-friendly material and food-grade plastic where applicable.',
       longDescription:
-        'From e-commerce mailer boxes with tear-strip reveals to rigid presentation cartons with custom molded-pulp inserts, Shrivana cartons protect fragile products across demanding supply chains while elevating every first touchpoint. Flat-packed delivery dramatically reduces warehouse volume and inbound freight emissions.',
-      image: '/images/p-boxes.webp',
-      alt: 'Three-quarter studio view of a natural kraft corrugated mailer box printed with the Shrivana logo beside a green foliage twig',
-      specs: ['E & B Flute', 'Custom Dieline', 'Plastic-Free Tape'],
-      materials: ['Recycled Corrugated Kraft', 'Unbleached Folding Board', 'Water-activated Tape'],
-      applications: ['E-commerce Fulfillment', 'Pharmaceuticals', 'Gift Sets', 'Electronics'],
-      dimensions: ['S mailer (200×150×60 mm)', 'M mailer (300×220×90 mm)', 'Custom rigid sizes'],
-      leadTime: '2–3 weeks from approved CAD sample', // TODO: replace with verified lead time
-      moq: '1,000 units per size', // TODO: replace with verified MOQ
-      printOptions: ['Inside-and-outside print', 'Foil-free blind deboss', 'Soy ink 2–4 color'],
+        'Shrivana Plastic Bottles support drinking water, beverage, hospitality, personal care, and household packaging requirements with dependable sealing and crisp custom branding. Our signature hybrid eco-friendly water bottle range pairs durable food-grade plastic structure with natural eco-friendly filler material for a tactile matte speckled aesthetic. Final resin composition, size availability, and disposal guidance depend on the selected SKU.',
+      image: '/images/p-bottles.webp',
+      alt: 'Two speckled cream Shrivana eco-friendly plastic water bottles with matte deep forest-green screw caps on warm ivory travertine stone',
+      specs: ['Hybrid Bio-Blend', 'Varied Sizes', 'Leak-Proof Cap'],
+      materials: [
+        'Food-Grade Plastic & Eco Material Blend', // TODO: verify exact polymer type & blend % per SKU
+        'Leak-Proof Screw Closure',
+        'Custom Branding & Finish Options',
+      ],
+      applications: ['Drinking Water Brands', 'Hotels & Hospitality', 'Corporate Gifting', 'Personal Care & Liquids'],
+      dimensions: ['Compact bottles', 'Standard daily capacities', 'Custom moulds subject to volume'], // TODO: confirm exact ml capacities
+      leadTime: 'Confirmed on quotation', // TODO: replace with verified lead time
+      moq: 'Confirmed per mould & SKU', // TODO: replace with verified MOQ
+      printOptions: ['Direct logo print', 'Custom colour caps', 'Sleeve or label branding'],
     },
     {
-      id: 'food',
+      id: 'flexible',
       number: '04',
-      slug: 'eco-food-packaging',
-      name: 'Eco Food Packaging',
-      shortName: 'Food Packaging',
-      tagline: 'Sugarcane bagasse bowls and grease-resistant kraft cartons.',
+      slug: 'flexible-plastic-packaging',
+      name: 'Flexible Plastic Packaging',
+      shortName: 'Flexible Packaging',
+      tagline: 'Flexible plastic films, rolls, and pouches for practical storage and handling.',
       description:
-        'Breathable molded bagasse bowls, clamshells, and folding takeout boxes crafted from agricultural byproducts for hot and cold menus.',
+        'Versatile flexible plastic packaging solutions — including packaging films and rolls — engineered for convenient storage, sealing, moisture protection, and efficient supply-chain handling.',
       longDescription:
-        'Designed for culinary kitchens, cafés, meal-prep brands, and artisanal caterers, our food-service line keeps vibrant dishes crisp and well-presented from pass to doorstep. Made from reclaimed sugarcane fiber and unbleached kraft board without added PFAS coatings.',
-      image: '/images/p-food.webp',
-      alt: 'Natural molded sugarcane bagasse takeaway bowls paired with unbleached kraft folding food boxes and fresh herbs',
-      specs: ['Bagasse Fiber', 'Hot & Cold Safe', 'No Added PFAS'], // TODO: verify food-contact certs per SKU
-      materials: ['Sugarcane Bagasse', 'Unbleached Kraft Board', 'Compostable Fiber Lid'],
-      applications: ['Restaurants & Cafés', 'Cloud Kitchens', 'Catering', 'Dry Goods'],
-      dimensions: ['500 ml round bowl', '750 ml deep bowl', '1000 ml hinged box', 'Clamshell tray'],
-      leadTime: '1–2 weeks stock / 3 weeks custom', // TODO: replace with verified lead time
-      moq: '2,000 units per SKU', // TODO: replace with verified MOQ
-      printOptions: ['Custom belly band', 'Lid emboss', 'Direct food-safe ink stamp'],
+        'Whether your operation packs dry goods, commercial components, or bulk inventory, Shrivana Flexible Plastic Packaging delivers consistent roll winding, sealability, and protective barrier performance. Films, sheets, rolls, and customised flexible formats can be specified by width, thickness, transparency, and print layout according to your equipment and production requirements.',
+      image: '/images/p-flexible.webp',
+      alt: 'Smooth rolls of frosted translucent biodegradable flexible plastic packaging film arranged on warm ivory stone',
+      specs: ['Films & Rolls', 'Moisture Shield', 'Custom Width'],
+      materials: [
+        'Flexible Plastic Packaging Film', // TODO: confirm exact film grade (LDPE/biodegradable/barrier) per SKU
+        'Optional Biodegradable Material Technology',
+        'Heat-Sealable & Roll-Form Options',
+      ],
+      applications: ['Dry & Bulk Goods', 'Food-Safe Outer Wrap', 'Industrial Packing', 'Storage & Handling'],
+      dimensions: ['Narrow & standard roll widths', 'Custom thickness & length', 'Cut sheets & flexible pouches'], // TODO: confirm exact roll specs
+      leadTime: 'Confirmed on quotation', // TODO: replace with verified lead time
+      moq: 'Confirmed per gauge & width', // TODO: replace with verified MOQ
+      printOptions: ['Flexographic roll printing', 'Translucent frosted or clear film', 'Custom core & wrap specs'],
     },
     {
-      id: 'cups',
+      id: 'garbage',
       number: '05',
-      slug: 'eco-cups-lids',
-      name: 'Eco Cups & Lids',
-      shortName: 'Cups & Lids',
-      tagline: 'Double-wall forest-green and kraft cups with fiber lids.',
+      slug: 'garbage-waste-management-bags',
+      name: 'Garbage & Waste Management Bags',
+      shortName: 'Garbage Bags',
+      tagline: 'Reliable waste collection bags for household and commercial applications.',
       description:
-        'Insulated matte forest-green and unbleached kraft paper beverage cups paired with snug-fitting compostable lids for everyday rituals.',
+        'Tear-resistant garbage and waste management bags supplied in convenient rolls and loose formats for everyday household, hospitality, office, and industrial waste handling.',
       longDescription:
-        'Replace conventional lined takeaway cups with thoughtful vessels that feel solid in the hand and look refined across specialty cafés, hospitality lounges, and corporate campuses. Available in single-wall, ripple-wall, and double-wall formats across hot and cold beverage sizes.',
-      image: '/images/p-cups.webp',
-      alt: 'Matte deep forest-green and unbleached kraft eco paper coffee cups with compostable lids arranged on ivory stone',
-      specs: ['Double-Wall', '8–16 oz Range', 'Fiber Lids'],
-      materials: ['FSC Paperboard', 'Plant-based Aqueous Coating', 'Molded Fiber Lid'], // TODO: verify coating cert per SKU
-      applications: ['Specialty Coffee', 'Hospitality', 'Events & Summits', 'Tea Bars'],
-      dimensions: ['8 oz / 240 ml', '12 oz / 350 ml', '16 oz / 470 ml'],
-      leadTime: '2–3 weeks from proof approval', // TODO: replace with verified lead time
-      moq: '5,000 units per size', // TODO: replace with verified MOQ
-      printOptions: ['Full wrap soy ink', 'Embossed sleeve', 'Deep-forest matte finish'],
-      isPlaceholderImage: true,
+        'Built for clean, dependable waste collection, our Garbage & Waste Management Bags are engineered to resist leaks and punctures across residential kitchens, hotels, healthcare facilities, offices, and commercial premises. Offered in standard bin sizes, thicknesses, colour-coding options, and perforated roll formats — with biodegradable material options available depending on specification and environmental conditions.',
+      image: '/images/p-garbage.webp',
+      alt: 'Rolls of matte deep forest-green and sage biodegradable garbage and waste management bags on warm ivory stone',
+      specs: ['Leak Resistant', 'Roll Formats', 'Household & Commercial'],
+      materials: [
+        'Durable Waste-Grade Plastic Film', // TODO: confirm exact blend & load rating per SKU
+        'Optional Biodegradable Formulation',
+        'Star-Seal or Flat-Seal Construction',
+      ],
+      applications: ['Households & Kitchens', 'Hotels & Hospitality', 'Offices & Facilities', 'Commercial Waste'],
+      dimensions: ['Small & medium bin liners', 'Large commercial drum bags', 'Custom sizes & roll counts'], // TODO: confirm exact sizes & micron specs
+      leadTime: 'Confirmed on quotation', // TODO: replace with verified lead time
+      moq: 'Confirmed per size & micron', // TODO: replace with verified MOQ
+      printOptions: ['Custom colour coding', 'Branded roll sleeve', 'Bulk institutional packs'],
     },
   ] as ProductCategory[],
 
@@ -247,7 +262,7 @@ export const SITE = {
     eyebrow: 'About Shrivana',
     headline: 'Packaging with a Purpose',
     scrollRevealText:
-      'At Shrivana Eco Packaging, we believe thoughtful vessels should protect both the product inside and the ecosystems beyond. From reclaimed agricultural fibers to unbleached kraft architectures, every line is crafted to reduce environmental impact while delivering tactile luxury, durability, and quiet confidence.',
+      'At Shrivana Eco Packaging, we develop eco-friendly and biodegradable plastic packaging designed for real-world performance. From polythene and carry bags to plastic bottles, flexible packaging films, and waste management bags, we focus on material innovation, dependable functionality, and more responsible plastic choices.',
     pullQuote: 'A Greener Tomorrow, with Shrivana.',
     ctaLabel: 'Know More About Us',
     image: '/images/about-hands.webp',
@@ -257,160 +272,158 @@ export const SITE = {
   processSteps: [
     {
       number: '01',
-      title: 'Source',
-      subtitle: 'Agricultural & Forest Fibers',
+      title: 'Material Selection',
+      subtitle: 'Polymer & Biodegradable Blends',
       description:
-        'We begin with rapidly renewable sugarcane bagasse, responsibly managed unbleached kraft pulp, and clean post-consumer paper fibers — diverting residue before it becomes waste.',
-      materialLabel: 'Sugarcane Bagasse Fiber',
+        'We select appropriate plastic resins and biodegradable additive or bio-blend formulations matched to the strength, flexibility, and handling needs of each product.',
+      materialLabel: 'Polymer Granules & Blends',
       image: '/images/material-bagasse.webp',
-      alt: 'Macro texture of raw golden-ivory dried sugarcane bagasse natural fibers',
-      isPlaceholderImage: true,
+      alt: 'Macro view of smooth translucent pale-ivory and sage biodegradable polymer resin pellets on warm stone',
     },
     {
       number: '02',
-      title: 'Shape',
-      subtitle: 'Precision Molding & Die-Cutting',
+      title: 'Extrusion & Molding',
+      subtitle: 'Films, Bags & Plastic Bottles',
       description:
-        'Custom steel molds and crisp structural CAD dielines press raw slurry and corrugated sheets into high-tolerance bottles, bowls, protective inserts, and folding cartons.',
-      materialLabel: 'Wet-Pressed Molded Pulp',
+        'Selected resins are extruded into smooth flexible packaging films and rolls, converted into polythene, carry, and garbage bags, or molded into lightweight plastic bottles.',
+      materialLabel: 'Flexible Polymer Film',
       image: '/images/material-pulp.webp',
-      alt: 'Extreme macro view of wet-pressed recycled molded paper pulp with natural speckles and organic dimples',
+      alt: 'Macro close-up of silky frosted matte translucent biodegradable plastic film layers in soft light',
     },
     {
       number: '03',
-      title: 'Print',
-      subtitle: 'Botanical Inks & Blind Deboss',
+      title: 'Customisation & Print',
+      subtitle: 'Sizes, Thickness & Branding',
       description:
-        'Water-based and soy-derived pigments, crisp debossing, and matte unbleached finishes showcase your brand mark with zero petroleum lamination or glossy plastic film.',
-      materialLabel: 'Layered Unbleached Kraft',
+        'Bag dimensions, film gauge, bottle caps, colour tints, and crisp brand logo printing are configured around your SKU requirements and production capabilities.',
+      materialLabel: 'Custom Printed Formats',
       image: '/images/material-kraft.webp',
-      alt: 'Extreme macro layers of torn deckled unbleached kraft paper sheets showing rich cellulose fiber edges',
+      alt: 'Macro study of deep forest-green and ivory printed eco-friendly plastic packaging textures',
     },
     {
       number: '04',
-      title: 'Ship',
-      subtitle: 'Flat-Packed & Route-Smart',
+      title: 'Quality & Dispatch',
+      subtitle: 'Functional Checks & Supply',
       description:
-        'Nested molds and flat-packed cartons maximize pallet density, lower inbound shipping volume, and arrive ready for fast filling lines across India and export partners.',
-      materialLabel: 'Transit-Ready Corrugated',
+        'Finished bags, rolls, and plastic bottles undergo sealing, thickness, and packing checks before organized dispatch to retail, commercial, and distribution partners.',
+      materialLabel: 'Packaged Rolls & Units',
       image: '/images/industry-ecommerce.webp',
-      alt: 'Stacked unbleached kraft shipping mailers sealed with paper tape and honeycomb wrap',
+      alt: 'Neatly packed rolls of biodegradable plastic bags and films prepared for commercial dispatch',
     },
   ] as ProcessStep[],
 
   impact: {
-    eyebrow: 'Our Impact in Numbers',
-    headline: 'Our Impact in Numbers',
+    eyebrow: 'Our Approach in Focus',
+    headline: 'Built for Practical Impact',
     subtitle:
-      'Illustrative planning benchmarks — replace with audited lifecycle data prior to public environmental reporting.', // TODO: remove disclaimer once audited metrics are supplied
+      'Indicative overview only — biodegradation performance depends on material composition and environmental conditions. Replace placeholders with verified lab data when available.', // TODO: attach accredited lab reports before publishing numeric claims
     stats: [
       {
         id: 'recyclable',
-        value: 100,
-        suffix: '%',
-        displayValue: '100%',
-        label: 'Recyclable',
-        detail: 'Target design standard across core paper & corrugated lines',
-        isPlaceholder: true, // TODO: replace with verified data
+        value: 5,
+        suffix: '+',
+        displayValue: '5 Core',
+        label: 'Plastic Lines',
+        detail: 'Polythene, carry bags, bottles, flexible films & waste bags',
+        isPlaceholder: true, // TODO: confirm full SKU count
       },
       {
         id: 'trees',
-        value: 1,
-        suffix: 'M+',
-        displayValue: '1M+',
-        label: 'Trees Saved',
-        detail: 'Placeholder projection from concept — update with audited figure',
-        isPlaceholder: true, // TODO: replace with verified data
+        value: null,
+        suffix: '',
+        displayValue: 'Custom',
+        label: 'Specs & Print',
+        detail: 'Tailored dimensions, gauges, colours & branding options',
+        isPlaceholder: false,
       },
       {
         id: 'planet',
         value: null,
         suffix: '',
-        displayValue: 'A Cleaner',
-        label: 'Planet',
-        detail: 'Circular fiber recovery engineered into every format',
-        isPlaceholder: true, // TODO: replace with verified data
+        displayValue: 'Responsible',
+        label: 'Plastic Tech',
+        detail: 'Exploring more responsible alternatives for plastic packaging',
+        isPlaceholder: false,
       },
     ] as ImpactStat[],
     calculator: {
-      eyebrow: 'Illustrative Estimate',
-      headline: 'Estimate Plastic Replaced',
+      eyebrow: 'Illustrative Planning Estimator',
+      headline: 'Estimate Packaging Volume',
       minUnits: 5000,
       maxUnits: 500000,
       step: 5000,
       defaultUnits: 50000,
       /**
-       * Editable conversion factors — ILLUSTRATIVE ONLY.
-       * TODO: replace with SKU-specific LCA measurements verified by an accredited lab.
+       * Editable reference factors — ILLUSTRATIVE ONLY.
+       * TODO: replace with verified SKU weights and accredited LCA measurements.
        */
       gramsPlasticPerUnit: 18,
       co2KgPerKgPlasticAvoided: 2.1,
       disclaimer:
-        'Illustrative estimate assuming 18 g single-use plastic avoided per unit and 2.1 kg CO2e/kg factor. Edit factors in src/data/site.ts with verified LCA data.',
+        'Illustrative planning estimate only (assuming 18 g reference weight per unit). Not a guaranteed environmental saving. Biodegradation depends on material composition and environmental conditions.',
     },
   },
 
   industries: [
     {
-      id: 'food',
+      id: 'retail',
       number: '01',
-      slug: 'food-beverage',
-      name: 'Food & Beverage',
-      headline: 'Freshness without fossil plastics',
+      slug: 'retail-shopping',
+      name: 'Retail & Shopping',
+      headline: 'Practical carry solutions with refined branding',
       description:
-        'Breathable sugarcane bagasse bowls, kraft takeout boxes, coffee pouches, and compostable beverage cups designed for culinary warmth.',
+        'Matte eco-friendly plastic carry bags, die-cut shoppers, and customised printed polythene bags built for boutiques, supermarkets, and everyday retail counters.',
+      image: '/images/industry-retail.webp',
+      alt: 'Boutique retail display showcasing matte ivory and deep forest-green biodegradable plastic carry bags',
+      solutions: ['Plastic Carry Bags', 'Die-Cut Handle Bags', 'Printed Polythene Bags', 'Garment Packaging'],
+    },
+    {
+      id: 'food',
+      number: '02',
+      slug: 'food-hospitality',
+      name: 'Food & Hospitality',
+      headline: 'Hygienic flexible films & hydration vessels',
+      description:
+        'Food-grade plastic packaging films, rolls, hybrid eco-friendly water bottles, and kitchen waste management bags supporting restaurants, cafés, and hotels.',
       image: '/images/industry-food.webp',
-      alt: 'Overhead still life of healthy bowls, roasted chickpeas, and dips in molded bagasse bowls and kraft takeout boxes',
-      solutions: ['Bagasse Bowls & Trays', 'Kraft Takeaway Cartons', 'Stand-Up Coffee Pouches', 'Double-Wall Cups'],
+      alt: 'Clean hospitality still life with speckled Shrivana eco-friendly plastic water bottles and flexible food packaging',
+      solutions: ['Plastic Water Bottles', 'Flexible Wrapping Films', 'Kitchen Waste Bags', 'Daily Carry Bags'],
     },
     {
       id: 'pharma',
-      number: '02',
-      slug: 'pharmaceuticals',
-      name: 'Pharmaceuticals',
-      headline: 'Clinical precision meets calm sustainability',
+      number: '03',
+      slug: 'healthcare-hygiene',
+      name: 'Healthcare & Hygiene',
+      headline: 'Dependable containment for clean environments',
       description:
-        'Tamper-evident unbleached cartons, molded fiber capsule trays, and protective apothecary inserts balancing hygiene with lower waste.',
+        'Protective biodegradable polythene bags, colour-coded waste management liners, and plastic bottles supporting clinics, pharmacies, and facility hygiene.',
       image: '/images/industry-pharma.webp',
-      alt: 'Minimalist botanical pharmaceutical flat-lay with kraft cartons, molded fiber capsule blister tray, and amber dropper bottles',
-      solutions: ['Molded Fiber Trays', 'Secondary Cartons', 'Dropper Box Inserts', 'Unbleached Mailers'],
+      alt: 'Clean apothecary and healthcare arrangement with frosted polythene bags, plastic bottles, and botanical greenery',
+      solutions: ['Hygiene Waste Bags', 'Protective Polythene Bags', 'Liquid Plastic Bottles', 'Sealed Pouches'],
     },
     {
       id: 'ecommerce',
-      number: '03',
-      slug: 'ecommerce',
-      name: 'E-commerce',
-      headline: 'Unboxing worthy of your product',
-      description:
-        'Durable E-flute corrugated mailers, honeycomb paper wraps, and water-activated kraft tape engineered to survive transit plastic-free.',
-      image: '/images/industry-ecommerce.webp',
-      alt: 'Neatly stacked unbleached kraft corrugated shipping boxes sealed with paper tape alongside honeycomb wrap',
-      solutions: ['Custom Mailer Boxes', 'Honeycomb Void Fill', 'Paper Shipping Tape', 'Return-Ready Strips'],
-    },
-    {
-      id: 'cosmetics',
       number: '04',
-      slug: 'cosmetics',
-      name: 'Cosmetics',
-      headline: 'Quiet earthy luxury on every shelf',
+      slug: 'ecommerce-logistics',
+      name: 'E-commerce & Logistics',
+      headline: 'Lightweight, moisture-safe flexible packing',
       description:
-        'Sculpted cream pulp shells, blind-debossed folding cartons, and snug protective cradles echoing the purity of clean botanical formulations.',
-      image: '/images/industry-cosmetics.webp',
-      alt: 'Clean-beauty skincare still life with molded fiber outer gift box, frosted glass serum dropper, and sage ceramic jar on travertine',
-      solutions: ['Molded Pulp Coffrets', 'Botanical Paper Bottles', 'Refill Sleeves', 'Rigid Gift Cartons'],
+        'Flexible plastic packaging rolls, protective films, and custom printed polybags engineered for compact storage, moisture protection, and efficient dispatch.',
+      image: '/images/industry-ecommerce.webp',
+      alt: 'E-commerce packing setup featuring frosted flexible plastic packaging films, rolls, and sealed polybags',
+      solutions: ['Packaging Films & Rolls', 'Custom Polythene Bags', 'Protective Wraps', 'Bulk Storage Bags'],
     },
     {
-      id: 'retail',
+      id: 'waste',
       number: '05',
-      slug: 'others',
-      name: 'Others',
-      headline: 'Tailored systems for modern retail',
+      slug: 'waste-management',
+      name: 'Waste & Commercial',
+      headline: 'Reliable waste collection for every space',
       description:
-        'From boutique carry bags with twisted kraft cords to custom rigid gift sets for hospitality, lifestyle goods, and corporate gifting.',
-      image: '/images/industry-retail.webp',
-      alt: 'Minimalist sustainable retail shelf displaying unbleached kraft paper carry bags and stacked forest-green gift boxes',
-      solutions: ['Boutique Carry Bags', 'Hospitality Amenities', 'Rigid Gift Boxes', 'Event Packaging'],
-      isPlaceholderImage: true,
+        'Everyday household garbage bags and heavy-duty commercial waste management bags supplied in perforated rolls for homes, offices, and institutional sites.',
+      image: '/images/industry-waste.webp',
+      alt: 'Minimalist utility interior showing deep forest-green biodegradable garbage bag rolls and neatly lined bin',
+      solutions: ['Household Garbage Bags', 'Commercial Bin Liners', 'Colour-Coded Rolls', 'Institutional Packs'],
     },
   ] as IndustryItem[],
 
@@ -418,7 +431,7 @@ export const SITE = {
     {
       id: 't1',
       quote:
-        'Shrivana Eco Packaging has been our trusted partner for sustainable packaging. The finish, consistency, and structural quality are exceptional.',
+        'Shrivana Eco Packaging delivers consistent quality across our biodegradable carry bags and everyday plastic packaging orders. Reliable finishes and smooth coordination.',
       author: 'Rahul Mehta',
       role: 'CEO',
       company: 'Green Brands',
@@ -428,7 +441,7 @@ export const SITE = {
     {
       id: 't2',
       quote:
-        'Their eco-friendly solutions genuinely align with our botanical brand values. Customers notice the tactile kraft unboxing immediately.',
+        'Their flexible plastic films and custom-printed polythene bags align well with our shift toward more responsible packaging choices without losing durability.',
       author: 'Priya Sharma',
       role: 'Founder',
       company: 'Nature First',
@@ -438,7 +451,7 @@ export const SITE = {
     {
       id: 't3',
       quote:
-        'Outstanding material quality and dependable delivery timelines. A thoughtful packaging partner built for a cleaner future.',
+        'Strong waste management bags and responsive customisation support. A practical partner for brands upgrading their plastic packaging standards.',
       author: 'Amit Verma',
       role: 'Director',
       company: 'Eco Life',
@@ -450,58 +463,58 @@ export const SITE = {
   sustainabilityPillars: [
     {
       number: '01',
-      title: 'Renewable Inputs',
-      body: 'Prioritizing rapidly renewable agricultural residues such as sugarcane bagasse alongside responsibly sourced kraft fibers.',
+      title: 'Biodegradable Material Tech',
+      body: 'Developing polythene bags, carry bags, films, and garbage bags using biodegradable plastic formulations suited to real-world packaging performance.',
     },
     {
       number: '02',
-      title: 'Mono-Material Thinking',
-      body: 'Designing cartons, trays, and mailers so consumers can recycle or compost them cleanly without separating mixed plastic layers.',
+      title: 'Accurate Material Distinction',
+      body: 'Biodegradable, compostable, and recyclable do not mean the same thing. We communicate end-of-life behaviour accurately based on each product composition.',
     },
     {
       number: '03',
-      title: 'Responsible Inks & Adhesives',
-      body: 'Water-based inks, soy pigments, starch glues, and water-activated kraft tapes help keep recycling streams uncontaminated.',
+      title: 'Functional Durability',
+      body: 'Effective packaging prevents product damage, moisture loss, and spillage — balancing responsible material choices with practical everyday strength.',
     },
     {
       number: '04',
-      title: 'Transparent Claims',
-      body: 'Every environmental specification should rest on verifiable SKU documentation rather than broad unsubstantiated slogans.', // TODO: attach verified certification PDFs
+      title: 'Evidence-Led Claims',
+      body: 'Biodegradation performance depends on material composition and environmental conditions. Numeric claims are only published when backed by lab reports.', // TODO: attach verified test PDFs
     },
   ],
 
   certifications: [
-    { label: 'FSC-Sourced Paper Options', status: 'Verify per SKU — TODO' },
-    { label: 'Food-Contact Compliance Testing', status: 'Attach lab certificate — TODO' },
-    { label: 'Compostability Standards (EN 13432 / ISO 17088)', status: 'Attach test report — TODO' },
-    { label: 'ISO 9001 Quality Management', status: 'Attach audit cert — TODO' },
+    { label: 'Material Composition & Polymer Spec Sheets', status: 'Attach verified SKU datasheet — TODO' },
+    { label: 'Biodegradation Lab Reports & Test Conditions', status: 'Attach accredited report — TODO' },
+    { label: 'Food-Contact Compliance (Applicable SKUs)', status: 'Attach lab certificate — TODO' },
+    { label: 'Gauge, Tensile & Seal Quality Checks', status: 'Attach internal QC sheet — TODO' },
   ],
 
   faqs: [
     {
-      question: 'What are your minimum order quantities (MOQs)?',
+      question: 'What types of plastic packaging does Shrivana offer?',
       answer:
-        'MOQs vary by format: corrugated boxes typically begin around 1,000 units, molded-fiber trays and bottles around 2,500 units, and printed pouches or cups around 5,000 units. Contact us for sample kits or pilot runs.', // TODO: verify MOQs
+        'Our range focuses on eco-friendly and biodegradable plastic packaging: biodegradable polythene bags, eco-friendly plastic carry bags, plastic bottles (including hybrid bio-blend water bottles), flexible plastic packaging films and rolls, garbage and waste management bags, and customised plastic packaging.',
     },
     {
-      question: 'Can every product be customized with our brand logo and dimensions?',
+      question: 'Are biodegradable, compostable, and recyclable the same thing?',
       answer:
-        'Yes. All structural dielines, pulp molds, kraft weights, embossing, and soy-based ink print plates can be tailored to your SKU dimensions and brand identity.',
+        'No. Recyclable plastics are processed back into material streams, compostable materials must meet specific disintegration standards under defined composting conditions, and biodegradable performance depends on both material composition and environmental conditions. Check SKU specifications for the exact end-of-life profile.',
     },
     {
-      question: 'Are your packaging materials microwave, freezer, or grease safe?',
+      question: 'Can bags, films, and plastic bottles be customised with our brand?',
       answer:
-        'Our sugarcane bagasse food-service line is engineered for both hot and chilled dishes with strong natural moisture resistance. Ask our team for SKU-specific thermal and barrier test sheets.',
+        'Yes. Subject to production capability and order volume, we support custom logo printing, bag colours, dimensions, film thickness (gauge), roll widths, bottle sizes, and closure colours.',
     },
     {
-      question: 'How long do production and delivery take?',
+      question: 'Do you share lab test reports for biodegradability claims?',
       answer:
-        'Unprinted stock formats typically dispatch within 1–2 weeks. Custom-printed cartons, pouches, and molded-fiber projects generally require 2–4 weeks following dieline and artwork approval.', // TODO: verify lead times
+        'We avoid making guaranteed universal biodegradation claims across all SKUs. Specific material formulations and available test documentation are shared directly during quotation so your team can evaluate performance accurately under applicable conditions.',
     },
     {
-      question: 'Do you provide physical samples before placing a bulk order?',
+      question: 'What are your minimum order quantities and lead times?',
       answer:
-        'Yes — we assemble curated material swatch kits and custom CAD white dummies so your team can test fit, drop protection, and tactile feel prior to full production.',
+        'MOQs and production timelines depend on product category, dimensions, thickness, and printing requirements. Share your brief via our quote form and our team will confirm current availability and schedules.', // TODO: verify MOQs & lead times
     },
   ] as FaqItem[],
 
@@ -510,50 +523,50 @@ export const SITE = {
     headlineLead: 'Hybrid Eco-Friendly',
     headlineAccent: 'Water Bottles',
     description:
-      'Engineered with a balanced mix of natural eco-friendly plant-fiber material and durable food-grade recyclable plastic — reducing virgin plastic per bottle while keeping every sip safe, lightweight, and leak-proof.',
-    note: 'Exact fiber-to-polymer ratio, BPA-free test reports, and recycling guidance vary by SKU — update verified specs in src/data/site.ts.', // TODO: replace with verified lab data
+      'Engineered with a balanced mix of natural eco-friendly filler material and durable food-grade plastic — exploring more responsible alternatives for plastic water bottles while keeping every sip lightweight, strong, and leak-proof.',
+    note: 'Exact material ratio, BPA-free testing, and disposal guidance vary by SKU — attach verified lab reports in src/data/site.ts.', // TODO: replace with verified lab data
     pillars: [
       {
-        title: 'Plant-Fiber Mix',
-        detail: 'Natural eco-friendly filler lends a warm speckled matte finish.',
+        title: 'Eco Material Mix',
+        detail: 'Natural eco-friendly filler creates a warm speckled matte finish.',
       },
       {
         title: 'Plastic Durability',
-        detail: 'Food-grade polymer backbone ensures everyday strength & sealing.',
+        detail: 'Food-grade plastic structure ensures everyday strength & sealing.',
       },
       {
-        title: 'Lower Virgin Plastic',
-        detail: 'Designed to reduce fossil-plastic content compared to standard bottles.',
+        title: 'Custom Branding',
+        detail: 'Logo printing, colour options & sizes subject to availability.',
       },
     ],
     gallery: [
       {
         id: 'scene',
         label: 'Forest Edition',
-        caption: 'Speckled ivory & kraft-tan bottles crafted for everyday hydration.',
+        caption: 'Speckled ivory & warm-tan plastic bottles crafted for everyday hydration.',
         image: '/images/wb-hero-scene.webp',
-        alt: 'Shrivana hybrid eco-friendly water bottles resting on a sunlit travertine slab in a deep forest-green botanical setting',
+        alt: 'Shrivana hybrid eco-friendly plastic water bottles resting on a sunlit travertine slab in a forest-green setting',
       },
       {
         id: 'lineup',
-        label: '3 Natural Finishes',
-        caption: 'Available in Ivory Speckle, Kraft Tan, and Sage Bio-Composite tones.',
+        label: '3 Bio-Tone Finishes',
+        caption: 'Shown in Ivory Speckle, Earth Tan, and Sage bio-blend finishes.',
         image: '/images/wb-lineup.webp',
-        alt: 'Lineup of three Shrivana hybrid eco-friendly water bottles in kraft-tan, cream-speckled, and sage-green finishes',
+        alt: 'Lineup of three Shrivana hybrid eco-friendly plastic water bottles in tan, cream-speckled, and sage-green finishes',
       },
       {
         id: 'mix',
         label: 'Material Blend',
-        caption: 'Pairing natural plant fibers with durable food-grade polymer resin.',
+        caption: 'Combining food-grade polymer resin with eco-friendly filler material.',
         image: '/images/wb-material-mix.webp',
-        alt: 'Editorial materials collage combining plant pulp fiber, unbleached kraft cellulose, and a speckled Shrivana hybrid water bottle',
+        alt: 'Materials-lab visual showing polymer resin pellets, biodegradable film blend, and a speckled Shrivana plastic water bottle',
       },
       {
         id: 'detail',
         label: 'Cap & Texture',
-        caption: 'Precision matte forest-green screw cap and tactile fiber-speckled wall.',
+        caption: 'Precision matte forest-green screw cap and tactile speckled bottle wall.',
         image: '/images/wb-detail.webp',
-        alt: 'Macro close-up of a speckled Shrivana hybrid eco water bottle neck, matte forest-green cap, and circular brand emblem',
+        alt: 'Macro close-up of a speckled Shrivana hybrid plastic water bottle neck, matte forest-green cap, and circular emblem',
       },
     ],
   },
@@ -563,7 +576,7 @@ export const SITE = {
     headlineAccent: 'Greener Tomorrow',
     headlineEnd: 'Together',
     description:
-      'Share your SKU specs, monthly volume, or timeline — our packaging engineers will send a tailored material recommendation and quote.',
+      'Share your bag sizes, film gauge, bottle volume, or custom print requirements — our packaging team will recommend suitable plastic packaging options and pricing.',
     buttonLabel: 'Request a Quote',
   },
 

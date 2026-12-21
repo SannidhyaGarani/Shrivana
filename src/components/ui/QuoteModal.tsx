@@ -251,7 +251,7 @@ export function QuoteModal({ open, onClose, defaultProduct = '' }: QuoteModalPro
                   rows={3}
                   value={form.message}
                   onChange={(e) => setForm({ ...form, message: e.target.value })}
-                  placeholder="Dimensions, barrier needs, print colors, launch month..."
+                  placeholder="Bag size, thickness, film width, bottle volume, print colors..."
                   className="w-full resize-none rounded-lg border border-forest-900/15 bg-white px-3.5 py-2.5 text-sm outline-none focus:border-forest-700"
                 />
                 {errors.message && <p className="mt-1 text-[11px] text-red-700">{errors.message}</p>}

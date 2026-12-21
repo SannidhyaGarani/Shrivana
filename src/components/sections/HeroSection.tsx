@@ -96,7 +96,7 @@ export function HeroSection() {
               <source srcSet="/images/hero-products.avif" type="image/avif" />
               <img
                 src="/images/hero-products.webp"
-                alt="Shrivana kraft stand-up zipper pouch, corrugated carton box, and speckled molded-pulp bottle with deep forest-green cap"
+                alt="Shrivana biodegradable plastic carry bag, matte forest-green waste management bag roll, and hybrid eco-friendly plastic water bottle"
                 width={1080}
                 height={700}
                 className="relative z-10 h-auto w-full object-contain drop-shadow-[0_18px_28px_rgba(6,18,11,0.58)]"

@@ -15,14 +15,14 @@ export default function SustainabilityPage() {
     <>
       <Seo
         title="Sustainability — Shrivana Eco Packaging"
-        description="Explore Shrivana's renewable fibers, mono-material engineering, transparent environmental roadmap, and packaging FAQs."
+        description="How Shrivana approaches biodegradable plastic packaging technology, clear material distinctions, and evidence-led specifications."
       />
       <PageHeader
         number="03"
         eyebrow="Sustainability"
-        titleLead="Crafted to Return"
-        titleAccent="Gently"
-        description="Material responsibility is not a marketing badge — it is engineered from the raw cellulose fiber up through inks, barrier linings, and end-of-life recovery."
+        titleLead="Responsible Plastic"
+        titleAccent="Technology"
+        description="Exploring more responsible alternatives for plastic packaging through biodegradable material technology, practical durability, and transparent SKU-level specifications."
       />
 
       <section className="bg-kraft-paper py-12 md:py-16">

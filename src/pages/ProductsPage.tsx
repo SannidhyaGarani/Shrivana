@@ -11,14 +11,14 @@ export default function ProductsPage() {
     <>
       <Seo
         title="Products — Shrivana Eco Packaging"
-        description="Explore Shrivana's five sustainable packaging collections: Eco Bottles, Kraft Pouches, Corrugated Boxes, Bagasse Food Packaging, and Cups & Lids."
+        description="Explore Shrivana's eco-friendly and biodegradable plastic packaging range: polythene bags, carry bags, plastic bottles, flexible films and rolls, and garbage bags."
       />
       <PageHeader
         number="02"
         eyebrow="Product Catalog"
-        titleLead="Five Thoughtful"
-        titleAccent="Collections"
-        description="Each collection is engineered to replace conventional single-use plastic while elevating shelf presence, transit safety, and brand tactility."
+        titleLead="Biodegradable Plastic"
+        titleAccent="Packaging"
+        description="Five practical packaging lines spanning polythene bags, carry bags, plastic bottles, flexible films and rolls, and waste management bags."
       />
 
       <section className="bg-kraft-paper py-12 md:py-16">

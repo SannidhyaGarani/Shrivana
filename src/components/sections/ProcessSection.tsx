@@ -24,11 +24,12 @@ export function ProcessSection() {
               id="process-heading"
               className="mt-2 font-display text-[1.9rem] leading-tight tracking-[-0.02em] text-forest-900 sm:text-4xl"
             >
-              From Plant to <span className="italic text-forest-700">Package</span>
+              From Resin to <span className="italic text-forest-700">Packaging</span>
             </h2>
           </div>
           <p className="max-w-sm text-xs leading-relaxed text-ink-muted sm:text-sm">
-            Four disciplined stages from reclaimed agricultural residue to transit-ready cartons.
+            Four focused stages from polymer selection and film extrusion to custom printing and
+            dispatch.
           </p>
         </div>
 
